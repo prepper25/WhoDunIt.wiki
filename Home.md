@@ -46,7 +46,7 @@ if(WDI_GameState() == GAMESTATE_GAMEACTIVE)
 Similar to `WDI_GameState()`, you can use this to do stuff in your scripts for a specific condition. The endings are defined like so:
 
 ```
-#libdefine END_INOLOSE 0		// the innocents lost; all innocents died and the murderer is alive
+#libdefine END_INOLOSE 0	// the innocents lost; all innocents died and the murderer is alive
 #libdefine END_MURLOSE 1        // the murderer lost; the innocents have killed him or he fell victim to a trap of his own
 #libdefine END_MURSUICIDE 2     // the murderer went insane and died
 ```
